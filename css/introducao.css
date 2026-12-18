@@ -65,3 +65,19 @@
       display: none;
     }
 }
+
+
+.introducao img {
+    transform: translateX(-12px);
+}
+
+.introducao > div {
+    text-align: center;
+}
+
+.introducao h1 {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto 30px;
+    text-align: center;
+}
